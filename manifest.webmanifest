@@ -4,8 +4,8 @@
  "lang": "ko",
  "start_url": "./index.html",
  "scope": "./",
- "display": "fullscreen",
- "orientation": "landscape",
+ "display": "standalone",
+ "orientation": "any",
  "background_color": "#14101f",
  "theme_color": "#14101f",
  "icons": [
