@@ -1,5 +1,5 @@
 // web_pwa.py가 만든 파일. 빌드마다 CACHE 이름이 바뀐다.
-const CACHE = 'astra-39a3dc32d3';
+const CACHE = 'astra-32ba5a5ff4';
 const FILES = ["./", "index.html", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "index.apple-touch-icon.png", "index.audio.position.worklet.js", "index.audio.worklet.js", "index.icon.png", "index.js", "index.part1.wasm", "index.part2.wasm", "index.part3.wasm", "index.png", "manifest.webmanifest"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
